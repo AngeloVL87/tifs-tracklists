@@ -1,6 +1,105 @@
 {
   "sets": [
     {
+      "id": "2015",
+      "title": "2015",
+      "file": "05. Yearmixes/2015/WORK.txt",
+      "files": [
+        "05. Yearmixes/2015/WORK.txt"
+      ],
+      "link": ""
+    },
+    {
+      "id": "2016",
+      "title": "2016",
+      "file": "05. Yearmixes/2016/Tracklist 2016.txt",
+      "files": [
+        "05. Yearmixes/2016/Tracklist 2016.txt"
+      ],
+      "link": ""
+    },
+    {
+      "id": "2017",
+      "title": "2017",
+      "file": "05. Yearmixes/2017/Yearmix 2017.txt",
+      "files": [
+        "05. Yearmixes/2017/Yearmix 2017.txt"
+      ],
+      "link": ""
+    },
+    {
+      "id": "2018",
+      "title": "2018",
+      "file": "05. Yearmixes/2018/Tracklist 2018.txt",
+      "files": [
+        "05. Yearmixes/2018/Tracklist 2018.txt"
+      ],
+      "link": ""
+    },
+    {
+      "id": "2019",
+      "title": "2019",
+      "file": "05. Yearmixes/2019/Yearmix 2019 .txt",
+      "files": [
+        "05. Yearmixes/2019/Yearmix 2019 .txt"
+      ],
+      "link": ""
+    },
+    {
+      "id": "2020",
+      "title": "2020",
+      "file": "05. Yearmixes/2020/Tracklist 2020.txt",
+      "files": [
+        "05. Yearmixes/2020/Tracklist 2020.txt"
+      ],
+      "link": ""
+    },
+    {
+      "id": "2021",
+      "title": "2021",
+      "file": "05. Yearmixes/2021/Tracklist 2021.txt",
+      "files": [
+        "05. Yearmixes/2021/Tracklist 2021.txt"
+      ],
+      "link": ""
+    },
+    {
+      "id": "2022",
+      "title": "2022",
+      "file": "05. Yearmixes/2022/Tracklist 2022.txt",
+      "files": [
+        "05. Yearmixes/2022/Tracklist 2022.txt"
+      ],
+      "link": ""
+    },
+    {
+      "id": "2023",
+      "title": "2023",
+      "file": "05. Yearmixes/2023/Tracklist 2023.txt",
+      "files": [
+        "05. Yearmixes/2023/Tracklist 2023.txt"
+      ],
+      "link": ""
+    },
+    {
+      "id": "2024",
+      "title": "2024",
+      "file": "05. Yearmixes/2024/Tracklist 2024.txt",
+      "files": [
+        "05. Yearmixes/2024/Tracklist 2024.txt"
+      ],
+      "link": ""
+    },
+    {
+      "id": "2025",
+      "title": "2025",
+      "file": "05. Yearmixes/2025/Tracklist 2025.txt",
+      "files": [
+        "05. Yearmixes/2025/Tracklist 2025.txt"
+      ],
+      "link": ""
+    },
+    {
       "id": "tifsep001",
       "title": "TIFSEP001",
       "file": "01. Episodes/TIFSEP001/TIFSEP#001 TRACKLIST.txt",
